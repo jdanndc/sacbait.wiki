@@ -1,1 +1,1 @@
-Welcome to the sacbait wiki!
+Welcome to the sacbait wiki, pilgrim!
